@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Cadastro</title>
+ <link rel="stylesheet" href="/static/cadatro.css">
+</head>
+<body>
+
+   <main class="conteiner">
+       
+       <!-- LADO ESQUERDO: Formulário de Cadastro -->
+       <div class="lado-cadastro">
+            <form class="cadastro" method="POST" action="/cadastrar_usuario">
+                <h1>cadastro</h1>
+
+                <!-- Sistema de duas colunas para os inputs -->
+                <div class="grid-inputs">
+                    <div class="box">
+                        <input placeholder="nome" type="text" name="nome" required>
+                    </div>
+
+                    <div class="box">
+                        <input placeholder="CPF" type="number" name="CPF" required>
+                    </div>
+
+                    <div class="box">
+                        <input placeholder="telefone" name="celular" type="tel">
+                    </div>
+
+                    <div class="box">
+                        <input placeholder="Email" name="email" type="email" required>
+                    </div>
+
+                    <div class="box">
+                        <input placeholder="senha" name="senha" type="password" required>
+                    </div>
+
+                    <div class="box">
+                        <input placeholder="confirme senha" type="password" required>
+                    </div>
+
+                    <!-- Checkbox embaixo das respectivas senhas -->
+                    <div class="checkbox-box">
+                        <label>
+                            <input type="checkbox"> mostrar senha
+                        </label>
+                    </div>
+
+                    <div class="checkbox-box">
+                        <label>
+                            <input type="checkbox"> mostrar senha
+                        </label>
+                    </div>
+
+                    <div class="box">
+                        <input placeholder="idade" name="data_nascimento" type="date" required>
+                    </div>
+
+                    <div class="box">
+                        <input placeholder="estado" name="estado" type="text">
+                    </div>
+
+                    <div class="box text-completo">
+                        <input placeholder="cidade" name="cidade" type="text">
+                    </div>
+                </div>
+
+                <button type="submit" class="loginF">cadastrar</button>
+
+                <div class="link">
+                    <a href="#">já possui cadastro?</a>
+                </div>
+            </form>
+       </div>
+
+       <!-- LADO DIREITO: Imagem de Cadastro -->
+       <div class="lado-imagem">
+           <!-- Substitua por sua imagem oficial -->
+           <img src="https://picsum.photos" alt="Imagem Cadastro">
+       </div>
+
+ </main>
+
+</body>
+</html>

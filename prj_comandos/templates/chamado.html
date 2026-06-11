@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abertura de Chamado - HelpDesk</title>
+  <link rel="stylesheet" href="/static/chamado.css">
+</head>
+<body>
+
+  <main class="dashboard">
+    
+    <!-- Cabeçalho Superior: Círculo de Perfil + Bloco de Nome -->
+    <header class="topo-perfil">
+      <div class="avatar-perfil"></div>
+      <div class="bloco-usuario">
+        <span class="label-nome">nome</span>
+        <input type="text" placeholder="Digite seu nome completo" required>
+      </div>
+    </header>
+
+    <!-- Área Central: Dividida em 3 Blocos de Conteúdo conforme o Wireframe -->
+    <section class="conteudo-central">
+      
+      <!-- Bloco 1 (Esquerdo): Lista Rígida para Seleção do Tipo de Máquina -->
+      <article class="bloco-filtro maquinas">
+        <h3>tipo de máquina</h3>
+        <div class="lista-opcoes">
+          <label class="item-opcao"><input type="radio" name="tipo_maquina" value="celular" checked> celular</label>
+          <label class="item-opcao"><input type="radio" name="tipo_maquina" value="notebook"> notebook</label>
+          <label class="item-opcao"><input type="radio" name="tipo_maquina" value="computador"> computador</label>
+          <label class="item-opcao"><input type="radio" name="tipo_maquina" value="monitor"> monitor</label>
+          <label class="item-opcao"><input type="radio" name="tipo_maquina" value="impressora"> impressora</label>
+        </div>
+      </article>
+
+      <!-- Bloco 2 (Central): Descrição Detalhada do Erro -->
+      <article class="bloco-filtro descricao">
+        <h3>o que está acontecendo?</h3>
+        <textarea placeholder="Descreva detalhadamente o problema ou defeito apresentado na máquina..."></textarea>
+      </article>
+
+      <!-- Bloco 3 (Direito): Upload de Arquivos / Evidências do Erro -->
+      <article class="bloco-filtro upload">
+        <h3>arquivos / evidências</h3>
+        <div class="zona-upload">
+          <input type="file" id="arquivo-erro" multiple>
+          <label for="arquivo-erro" class="btn-upload">
+            <span>clique para selecionar</span>
+            <small>imagens, logs ou PDFs</small>
+          </label>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Bloco Inferior (Rodapé): Área de Confirmação e Envio -->
+    <footer class="bloco-inferior">
+      <button type="submit" class="btn-enviar">abrir chamado no helpdesk</button>
+    </footer>
+
+  </main>
+
+</body>
+</html>

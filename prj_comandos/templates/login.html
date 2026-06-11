@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Desk Comandos - Login</title>
+  <link rel="stylesheet" href="/static/login.css">
+  <!-- Link do Font Awesome para os ícones funcionarem -->
+  <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+
+  <div class="conteiner">
+    
+    <!-- LADO ESQUERDO: IMAGEM (Preenche todo o espaço) -->
+    <div class="lado-imagem">
+      <img src="/static/com.jpg" alt="Help Desk Comandos Logo">
+    </div>
+
+    <!-- LADO DIREITO: FORMULÁRIO -->
+    <div class="lado-login">
+      <form id="form" onsubmit="event.preventDefault(); alert('Login efetuado com sucesso!');">
+        
+        <h1>login</h1>
+        
+        <div class="input-box">
+          <input type="email" placeholder="e-mail" required>
+        </div>
+        
+        <div class="input-box">
+          <input type="password" placeholder="senha" required>
+        </div>
+        
+        <div class="lembrar_senha">
+          <label>
+            <input type="checkbox"> lembrar de mim
+          </label>
+          <a href="#">esqueceu a senha?</a>
+        </div>
+        
+        <button type="submit" class="login">entrar</button>
+        
+        <div class="cadastrar">
+          <p>não tem uma conta? <a href="#">cadastre-se</a></p>
+        </div>
+        
+      </form>
+    </div>
+
+  </div>
+
+</body>
+</html>

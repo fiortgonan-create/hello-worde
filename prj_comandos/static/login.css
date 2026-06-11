@@ -1,0 +1,196 @@
+@import url('https://googleapis.com');
+
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    font-family: 'Figtree', sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    min-height: 100vh;
+    background-color: #1e1e1e; 
+    padding: 20px;
+}
+
+/* O container agora se comporta como uma linha (lado a lado) */
+.conteiner{
+    display: flex;
+    width: 850px; /* Largura expandida para acomodar a imagem e o login juntos */
+    max-width: 100%;
+    height: 550px; /* Altura fixa para manter o design estrito e simétrico */
+    background-color: rgb(117, 117, 117);
+    border: 2px solid rgba(225, 225, 225, 0.2);
+    border-radius: 20px; 
+    overflow: hidden; /* Garante que as bordas arredondadas cortem a imagem perfeitamente */
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5); 
+}
+
+/* --- LADO ESQUERDO: IMAGEM --- */
+.lado-imagem {
+    flex: 1; /* Ocupa exatamente metade do container */
+    height: 100%;
+    background-color: #2a2a2a; /* Cor de fundo reserva */
+}
+
+.lado-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Faz a imagem cobrir o espaço sem distorcer */
+    display: block;
+}
+
+/* --- LADO DIREITO: FORMULÁRIO --- */
+.lado-login {
+    flex: 1; /* Ocupa a outra metade do container */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centraliza o formulário verticalmente no seu lado */
+    padding: 40px; /* Espaçamento interno confortável para os inputs */
+}
+
+#form{
+    display: flex;
+    flex-direction: column;
+    gap: 24px; /* Mantém o controle de espaçamento sem usar margins */
+}
+
+.conteiner h1{
+    font-size: 38px;
+    font-weight: 800; 
+    text-align: center;
+    color: #000;
+    margin-bottom: 5px;
+}
+
+.input-box{
+    width: 100%;
+    height: 50px; 
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 45px; 
+    outline: none;
+    padding: 0 25px; 
+    font-size: 16px;
+    background-color: #fff;
+    color: #333;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.input-box input:focus {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+    transform: scale(1.01);
+}
+
+.input-box input::placeholder{
+    color: rgba(0, 0, 0, 0.4);
+}
+
+.lembrar_senha{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5px; 
+}
+
+.lembrar_senha label{
+    display: flex;
+    align-items: center;
+    gap: 8px; 
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.lembrar_senha label input{
+    accent-color: #fff; 
+    cursor: pointer;
+}
+
+.lembrar_senha a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.lembrar_senha a:hover{
+    text-decoration: underline;
+}
+
+.login{
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 45px;
+    outline: none;
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: lowercase; 
+    background-color: #fff;
+    color: #000;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.login:hover{
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.login:active {
+    transform: scale(0.98); 
+}
+
+.cadastrar{
+    text-align: center;
+}
+
+.cadastrar p{
+    color: #fff;
+    font-size: 14px;
+}
+
+.cadastrar a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.cadastrar a:hover{
+    text-decoration: underline;
+}
+
+/* --- RESPONSIVIDADE (PARA CELULAR) --- */
+@media (max-width: 768px) {
+    .conteiner {
+        flex-direction: column; /* Empilha a imagem no topo e o formulário embaixo */
+        height: auto;
+        width: 100%;
+        max-width: 400px;
+    }
+    .lado-imagem {
+        height: 200px; /* Reduz o tamanho da imagem no celular */
+    }
+}
+
+/* --- LADO ESQUERDO: IMAGEM --- */
+.lado-imagem {
+    flex: 1; /* Ocupa exatamente metade do container */
+    height: 100%;
+    background-color: #030c1b; /* Cor alterada para casar com o fundo escuro da logo */
+}
+
+.lado-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Ajusta a imagem inteira dentro do espaço sem cortar */
+    background-color: #030c1b; /* Garante que o fundo da imagem case com o fundo do container */
+    display: block;
+}
